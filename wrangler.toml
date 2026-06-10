@@ -1,0 +1,6 @@
+name = "fund-tracker"
+pages_build_output_dir = "deploy"
+
+[[kv_namespaces]]
+binding = "FUND_KV"
+id = "f2b360796d084dfa9b9b833f1aad6aa7"

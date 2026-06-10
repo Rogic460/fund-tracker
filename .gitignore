@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Build artifacts
+.wrangler/
+.dev.vars
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Temp files
+check.js
+test-api.js
+fix-frontend.js
+fix-frontend2.js
+fix-api.js
+gen-pages.js
+build.js
+extract.js
+add-route.js
+_gethtml.js
+deploy/
+pages-build/

@@ -1,0 +1,10 @@
+name = "fund-tracker"
+main = "workers/api.js"
+compatibility_date = "2024-01-10"
+
+[[kv_namespaces]]
+binding = "FUND_KV"
+id = "f2b360796d084dfa9b9b833f1aad6aa7"
+
+[triggers]
+crons = ["*/5 1-7 * * 1-5"]
